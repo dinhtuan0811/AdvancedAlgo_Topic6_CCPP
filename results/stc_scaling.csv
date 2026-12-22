@@ -1,0 +1,7 @@
+map_name,map_type,seed,algorithm,rows,cols,free_cells,reachable_free_cells,covered_cells,coverage_pct,reachable_coverage_pct,path_length,turn_count,uturn_count,overlap_visits,overlap_pct,energy_cost,invalid_moves,runtime_ms,nodes_expanded,peak_memory_bytes,is_closed_tour
+open_16,scaling_open,0,STC-DFS,16,16,256,256,256,100.0000,100.0000,256,34,0,0,0.0000,290.00,0,0.004300,64,2248,1
+open_32,scaling_open,0,STC-DFS,32,32,1024,1024,1024,100.0000,100.0000,1024,66,0,0,0.0000,1090.00,0,0.037500,256,8968,1
+open_64,scaling_open,0,STC-DFS,64,64,4096,4096,4096,100.0000,100.0000,4096,130,0,0,0.0000,4226.00,0,0.100700,1024,35848,1
+open_128,scaling_open,0,STC-DFS,128,128,16384,16384,16384,100.0000,100.0000,16384,258,0,0,0.0000,16642.00,0,0.334800,4096,143368,1
+open_256,scaling_open,0,STC-DFS,256,256,65536,65536,65536,100.0000,100.0000,65536,514,0,0,0.0000,66050.00,0,1.805200,16384,573448,1
+open_512,scaling_open,0,STC-DFS,512,512,262144,262144,262144,100.0000,100.0000,262144,1026,0,0,0.0000,263170.00,0,8.327700,65536,2293768,1
