@@ -1,0 +1,9 @@
+instance,mega_nodes,proven_optimal,trees_explored,opt_turns,dfs_turns,bfs_turns,hbias_turns,straight_turns,stc_opt_turns,gap_dfs_pct,gap_bfs_pct,gap_stc_opt_pct
+open_2x2,4,1,1,8,8,8,8,8,8,0.00,0.00,0.00
+open_2x3,6,1,1,8,8,12,8,8,8,0.00,50.00,0.00
+open_3x3,9,1,92,12,14,12,12,12,12,16.67,0.00,0.00
+obs_3x3_center,8,1,15,10,10,10,10,10,10,0.00,0.00,0.00
+open_3x4,12,1,116,12,18,16,12,12,12,50.00,33.33,0.00
+obs_4x4_two_pillars,14,1,94,16,20,20,18,18,16,25.00,25.00,0.00
+obs_4x4_u_room,14,1,77,12,18,18,14,14,12,50.00,50.00,0.00
+open_4x4,16,1,2924,16,18,16,16,16,16,12.50,0.00,0.00
